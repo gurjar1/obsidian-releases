@@ -24576,4 +24576,12 @@
     "description": "This plugin has not been manually reviewed by Obsidian staff. Right-click any link to open a temporary base showing all files that link to it.",
     "repo": "lumyo/obsidian-base-backlinks-viewer"
   }
+,
+	{
+		"id": "auto-heading",
+		"name": "Auto Heading",
+		"author": "gurjar1",
+		"description": "Automatic heading numbering with burn-in for TOC/PDF/Publish, visual-only decorations, per-note control, and smart detection of existing numbers.",
+		"repo": "gurjar1/auto-heading-obsidian"
+	}
 ]
